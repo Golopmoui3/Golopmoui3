@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/Golopmoui3/Golopmoui3/main/assets/header.svg" width="100%" alt="Golopmoui3 Header"/>
 
 <p align="center">
-  <a href="https://github.com/Golopmoui3?tab=repositories"><img src="https://img.shields.io/static/v1?label=%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8&message=32&color=1e90ff&style=for-the-badge&logo=github" alt="repos"></a>
+  <a href="https://github.com/Golopmoui3?tab=repositories"><img src="https://img.shields.io/static/v1?label=%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8&message=42&color=1e90ff&style=for-the-badge&logo=github" alt="repos"></a>
   <img src="https://img.shields.io/static/v1?label=%D0%A4%D0%BE%D0%BA%D1%83%D1%81&message=%D0%9E%D1%85%D0%BE%D1%82%D0%B0%20%D0%B7%D0%B0%20%D0%B1%D0%B0%D0%B3%D0%B0%D0%BC%D0%B8&color=ff69b4&style=for-the-badge&logo=target" alt="focus">
   <img src="https://img.shields.io/static/v1?label=%D0%98%D0%B7%D0%BE%D0%BB%D1%8F%D1%86%D0%B8%D1%8F&message=WSL2%20%2B%20Docker&color=00CED1&style=for-the-badge&logo=docker" alt="isolation">
   <img src="https://img.shields.io/static/v1?label=%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81&message=Active%20Builder&color=brightgreen&style=for-the-badge" alt="status">
@@ -31,6 +31,7 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Java%2021-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
 </p>
@@ -64,6 +65,7 @@
 
 | PR | Репозиторий / Что сделано |
 |---|---|
+| <img src="https://raw.githubusercontent.com/Golopmoui3/Golopmoui3/main/assets/icons/check.png" width="18" height="18" valign="middle"/> [TelegramMessenger/telegram-macos#4272](https://github.com/TelegramMessenger/telegram-macos/pull/4272) | InstantPageRendering, ChatUI, FeatureScreensUI: share placeholder webpage helper (#3885, landed in beta `59e3d80bb6`) |
 | <img src="https://raw.githubusercontent.com/Golopmoui3/Golopmoui3/main/assets/icons/check.png" width="18" height="18" valign="middle"/> [TickTockBent/Sopholeth#279](https://github.com/TickTockBent/Sopholeth/pull/279) | fix(storage): page /v1/keys from ordered treap with indexed expiry min-heap (#220, #162) |
 | <img src="https://raw.githubusercontent.com/Golopmoui3/Golopmoui3/main/assets/icons/check.png" width="18" height="18" valign="middle"/> [linagora/cozy-stack#5137](https://github.com/linagora/cozy-stack/pull/5137) | fix(registry): advance cursor past masked duplicates to prevent infinite loop |
 | <img src="https://raw.githubusercontent.com/Golopmoui3/Golopmoui3/main/assets/icons/check.png" width="18" height="18" valign="middle"/> [gajus/liqe#53](https://github.com/gajus/liqe/pull/53) | fix: do not include highlights from non-matching branches |
@@ -196,10 +198,10 @@
 ## <img src="https://raw.githubusercontent.com/Golopmoui3/Golopmoui3/main/assets/icons/chart.png" width="24" height="24" valign="middle" alt="chart"/> Активность и статистика
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8&message=32&color=1e90ff&style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
-  <img src="https://img.shields.io/static/v1?label=%D0%92%D0%BA%D0%BB%D0%B0%D0%B4%20%D0%B2%20Open%20Source&message=14%20PRs&color=brightgreen&style=for-the-badge&logo=git&logoColor=white" alt="PRs" />
-  <img src="https://img.shields.io/badge/Upstream%20Merged-4%20PRs-orange?style=for-the-badge&logo=githubactions&logoColor=white" alt="Merged" />
-  <img src="https://img.shields.io/static/v1?label=%D0%A1%D1%82%D0%B5%D0%BA&message=Rust%20%7C%20Go%20%7C%20Python%20%7C%20TS%20%7C%20Java&color=blueviolet&style=for-the-badge" alt="Stack" />
+  <img src="https://img.shields.io/static/v1?label=%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8&message=42&color=1e90ff&style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
+  <img src="https://img.shields.io/static/v1?label=%D0%92%D0%BA%D0%BB%D0%B0%D0%B4%20%D0%B2%20Open%20Source&message=17%20PRs&color=brightgreen&style=for-the-badge&logo=git&logoColor=white" alt="PRs" />
+  <img src="https://img.shields.io/badge/Upstream%20Merged-9%20PRs-orange?style=for-the-badge&logo=githubactions&logoColor=white" alt="Merged" />
+  <img src="https://img.shields.io/static/v1?label=%D0%A1%D1%82%D0%B5%D0%BA&message=Rust%20%7C%20Go%20%7C%20Python%20%7C%20Swift%20%7C%20TS%20%7C%20Java&color=blueviolet&style=for-the-badge" alt="Stack" />
 </p>
 
 ---

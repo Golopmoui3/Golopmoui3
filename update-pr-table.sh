@@ -14,12 +14,19 @@ open_prs=$(gh api "search/issues?q=type:pr+author:${OWNER}+is:open&per_page=50&s
     | [.number, .repository_url, .title, .html_url]
     | @tsv' 2>/dev/null || true)
 
+# Вручную заленженные в upstream PR (GitHub закрывает их без флага merged)
+read -r -d '' extra_merged_prs <<'EOF' || true
+4272	https://api.github.com/repos/TelegramMessenger/telegram-macos	InstantPageRendering, ChatUI, FeatureScreensUI: share placeholder webpage helper (#3885, landed in beta `59e3d80bb6`)	https://github.com/TelegramMessenger/telegram-macos/pull/4272
+EOF
+
 # Смёрженные PR в upstream (исключая собственные репозитории)
-merged_prs=$(gh api "search/issues?q=type:pr+author:${OWNER}+is:merged+-user:${OWNER}&per_page=50&sort=updated&order=desc" \
+merged_prs_api=$(gh api "search/issues?q=type:pr+author:${OWNER}+is:merged+-user:${OWNER}&per_page=50&sort=updated&order=desc" \
   --jq '.items[]
     | select(.pull_request != null)
     | [.number, .repository_url, .title, .html_url]
     | @tsv' 2>/dev/null || true)
+
+merged_prs=$(printf '%s\n%s\n' "$extra_merged_prs" "$merged_prs_api" | awk -F'\t' 'NF>=4 && !seen[$4]++')
 
 table=""
 
